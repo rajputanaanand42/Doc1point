@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0f3a30">
-  <meta name="description" content="Doc1Point, Sasaram: doctors from Sasaram, Patna, Delhi and Varanasi, an on-site lab and a discount pharmacy under one roof, with power backup and a comfortable waiting area. Doctors can book fully managed consultation cabins by the hour or day.">
+  <meta name="description" content="Doc1Point, Sasaram: doctors from Sasaram, Patna, Delhi and Varanasi, an on-site lab and a discount pharmacy under one roof, open 8 am to 10 pm. Doctors can book fully managed consultation cabins by the hour or day.">
   <title>Doc1Point | Doctors, Lab &amp; Medicines in Sasaram</title>
   <meta property="og:type" content="website">
   <meta property="og:title" content="Doc1Point | Doctors, Lab &amp; Medicines in Sasaram">
@@ -54,13 +54,13 @@
       <nav id="main-nav" class="main-nav" aria-label="Main navigation" data-copy-label="navLabel">
         <a href="#services" data-copy="navServices">Services</a>
         <a href="#doctors" data-copy="navDoctors">Doctors</a>
-        <a href="#visit" data-copy="navVisit">Book a visit</a>
+        <a class="nav-book" href="#visit" data-copy="navVisit">Book a visit</a>
         <a href="#cabins" data-copy="navCabins">For doctors</a>
         <a href="#faq" data-copy="navFaq">FAQ</a>
       </nav>
       <div class="header-actions">
         <button class="lang-toggle" id="language-button" type="button" aria-label="हिन्दी में पढ़ें" lang="hi">हिन्दी</button>
-        <a class="button button-primary header-cta" href="tel:+919999199012" data-phone-link><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span data-copy="callNow">Call now</span></a>
+        <a class="button button-primary header-cta" href="#visit"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span data-copy="bookVisit">Book a visit</span></a>
         <button class="menu-button" id="menu-button" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Menu" data-copy-label="menu" hidden>
           <svg class="icon menu-open" aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon menu-close" aria-hidden="true"><use href="#i-close"/></svg>
         </button>
@@ -73,13 +73,14 @@
     <section class="hero" id="home" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="pill reveal"><span class="pulse" aria-hidden="true"></span><span data-copy="heroPill">Now open in Sasaram, Bihar</span></p>
+          <p class="pill reveal"><span class="pulse" aria-hidden="true"></span><span data-copy="heroPill">Open 8 am – 10 pm in Sasaram</span></p>
           <h1 id="hero-title" class="reveal"><span data-copy="heroLine1">Doctor, lab and medicines.</span> <em data-copy="heroLine2">One visit.</em></h1>
-          <p class="hero-lead reveal" data-copy="heroLead">Specialist doctors from Patna, Delhi and Varanasi now see patients in Sasaram. Get your tests done and collect discounted medicines in the same building. No running around town.</p>
+          <p class="hero-lead reveal" data-copy="heroLead">Specialists from Patna, Delhi and Varanasi now see patients in Sasaram. Tests and discounted medicines are in the same building.</p>
           <div class="hero-actions reveal">
             <a class="button button-primary button-lg" href="#visit"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span data-copy="bookVisit">Book a visit</span></a>
-            <a class="button button-ghost button-lg" href="tel:+919999199012" data-phone-link><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span data-phone-text>+91 99991 99012</span></a>
+            <a class="button button-ghost button-lg hero-call" href="tel:+919999199012" data-phone-link><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span data-phone-text>+91 99991 99012</span></a>
           </div>
+          <p class="doctor-link reveal"><span data-copy="docAsk">Are you a doctor?</span> <a href="#cabins"><span data-copy="docLink">Book a cabin</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
           <ul class="hero-proof reveal" aria-label="Why Doc1Point" data-copy-label="proofLabel">
             <li><strong>3<span>in</span>1</strong><span data-copy="proof1">Doctor, lab &amp; pharmacy</span></li>
             <li><strong>4</strong><span data-copy="proof2">Cities our doctors come from</span></li>
@@ -155,22 +156,6 @@
       </div>
     </section>
 
-    <!-- COMFORT -->
-    <section class="comfort section" id="comfort" aria-labelledby="comfort-title">
-      <div class="container">
-        <div class="section-head split reveal">
-          <div><p class="eyebrow" data-copy="comfortKicker">Your comfort</p><h2 id="comfort-title" data-copy="comfortTitle">A clinic that feels calm, not crowded.</h2></div>
-          <p data-copy="comfortIntro">From the moment you arrive to the moment you leave, our team takes care of the details so you can focus on getting better.</p>
-        </div>
-        <div class="comfort-grid">
-          <article class="comfort-card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-sofa"/></svg></span><h3 data-copy="wait1T">A waiting area you'll like</h3><p data-copy="wait1D">Clean, comfortable seating in a calm, bright space.</p></article>
-          <article class="comfort-card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg></span><h3 data-copy="power1T">Power backup</h3><p data-copy="power1D">The clinic, lab and lights keep running during power cuts.</p></article>
-          <article class="comfort-card reveal"><span class="tag tag-paid" data-copy="paid">Paid</span><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-cup"/></svg></span><h3 data-copy="snack1T">Snacks &amp; drinks</h3><p data-copy="snack1D">Juice, cold drinks and biscuits at a small charge.</p></article>
-          <article class="comfort-card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-headset"/></svg></span><h3 data-copy="manage1T">We handle everything</h3><p data-copy="manage1D">Your booking, your turn and your follow-ups, managed by our team from start to finish.</p></article>
-        </div>
-      </div>
-    </section>
-
     <!-- DOCTORS -->
     <section class="doctors" id="doctors" aria-labelledby="doctors-title">
       <div class="container doctors-grid">
@@ -184,7 +169,7 @@
             <li><span class="dot"></span><strong data-copy="cityVaranasi">Varanasi</strong><small data-copy="visiting">Visiting specialists</small></li>
             <li><span class="dot"></span><strong data-copy="cityDelhi">Delhi</strong><small data-copy="visiting">Visiting specialists</small></li>
           </ul>
-          <a class="button button-gold" href="#visit"><span data-copy="askSchedule">Ask who is visiting this week</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="button button-gold" href="https://wa.me/919999199012" data-wa-msg="msgSchedule" target="_blank" rel="noopener"><span data-copy="askSchedule">Ask who is visiting this week</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
         <figure class="route-map reveal" aria-hidden="true">
           <svg viewBox="0 0 640 360" role="presentation">
@@ -207,6 +192,22 @@
       </div>
     </section>
 
+    <!-- COMFORT -->
+    <section class="comfort section" id="comfort" aria-labelledby="comfort-title">
+      <div class="container">
+        <div class="section-head split reveal">
+          <div><p class="eyebrow" data-copy="comfortKicker">Your comfort</p><h2 id="comfort-title" data-copy="comfortTitle">A clinic that feels calm, not crowded.</h2></div>
+          <p data-copy="comfortIntro">From the moment you arrive to the moment you leave, our team takes care of the details so you can focus on getting better.</p>
+        </div>
+        <div class="comfort-grid">
+          <article class="comfort-card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-sofa"/></svg></span><h3 data-copy="wait1T">A waiting area you'll like</h3><p data-copy="wait1D">Clean, comfortable seating in a calm, bright space.</p></article>
+          <article class="comfort-card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg></span><h3 data-copy="power1T">Power backup</h3><p data-copy="power1D">The clinic, lab and lights keep running during power cuts.</p></article>
+          <article class="comfort-card reveal"><span class="tag tag-paid" data-copy="paid">Paid</span><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-cup"/></svg></span><h3 data-copy="snack1T">Snacks &amp; drinks</h3><p data-copy="snack1D">Juice, cold drinks and biscuits at a small charge.</p></article>
+          <article class="comfort-card reveal"><span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-headset"/></svg></span><h3 data-copy="manage1T">We handle everything</h3><p data-copy="manage1D">Your booking, your turn and your follow-ups, managed by our team from start to finish.</p></article>
+        </div>
+      </div>
+    </section>
+
     <!-- VISIT / BOOKING -->
     <section class="visit section" id="visit" aria-labelledby="visit-title">
       <div class="container visit-grid">
@@ -215,6 +216,7 @@
           <h2 id="visit-title" data-copy="visitTitle">Tell us what you need. We will do the rest.</h2>
           <p class="section-lead" data-copy="visitText">Fill in a few details and send them to us on WhatsApp. Our team will reply with the doctor's timings and confirm your slot. Prefer to talk? Just call.</p>
           <ul class="assurances">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span data-copy="hours">Open 8 am to 10 pm</span></li>
             <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span data-copy="assure1">Booking ahead means less waiting at the clinic</span></li>
             <li><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><span data-copy="assure2">Your details go only to our clinic team</span></li>
             <li><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><span data-copy="assure3">Hindi or English, whichever you prefer</span></li>
@@ -226,7 +228,8 @@
           <h3 data-copy="formTitle">Request an appointment</h3>
           <div class="field">
             <label for="f-name" data-copy="fName">Patient name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="form-error">
+            <p class="form-error" id="form-error" role="alert" hidden data-copy="formError">Please enter the patient's name.</p>
           </div>
           <fieldset class="field">
             <legend data-copy="fNeed">What do you need?</legend>
@@ -259,7 +262,6 @@
             <label for="f-note"><span data-copy="fNote">Anything we should know?</span> <span class="optional" data-copy="optional">(optional)</span></label>
             <textarea id="f-note" name="note" rows="2" data-copy-ph="notePh" placeholder="For example: a doctor you'd like to see"></textarea>
           </div>
-          <p class="form-error" id="form-error" role="alert" hidden data-copy="formError">Please enter the patient's name.</p>
           <button class="button button-whatsapp button-lg button-block" type="submit"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><span data-copy="sendWa">Send on WhatsApp</span></button>
           <p class="form-note" data-copy="formNote">Opens WhatsApp with your message ready. Nothing is sent until you tap send.</p>
         </form>
@@ -275,16 +277,18 @@
             <h2 id="cabins-title" data-copy="cabinsTitle">It feels like your own clinic. We do all the running.</h2>
             <p class="cabins-lead" data-copy="cabinsText">Book a cabin by the hour or for the full day and simply see your patients. Our team runs the clinic end to end, from appointments to the front desk, and looks after you while you work.</p>
             <div class="plans">
-              <div class="plan">
+              <a class="plan" href="https://wa.me/919999199012" data-wa-msg="msgPlanHour" target="_blank" rel="noopener">
                 <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
                 <h3 data-copy="planHourT">Hourly</h3>
                 <p data-copy="planHourD">For a short OPD or a few follow-ups</p>
-              </div>
-              <div class="plan plan-featured">
+                <span class="plan-go"><span data-copy="planAsk">Ask on WhatsApp</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+              </a>
+              <a class="plan" href="https://wa.me/919999199012" data-wa-msg="msgPlanDay" target="_blank" rel="noopener">
                 <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>
                 <h3 data-copy="planDayT">Full day</h3>
                 <p data-copy="planDayD">For a regular weekly visit to Sasaram</p>
-              </div>
+                <span class="plan-go"><span data-copy="planAsk">Ask on WhatsApp</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+              </a>
             </div>
             <a class="button button-gold button-lg" href="tel:+919999199012" data-phone-link><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span data-copy="cabinCall">Call to book a cabin</span></a>
             <p class="cabins-note" data-copy="cabinsNote">Ask about rates and open slots when you call.</p>
@@ -322,6 +326,7 @@
           <p class="section-lead" data-copy="faqText">Can't find your answer? Call us. A real person picks up.</p>
         </div>
         <div class="faq-list reveal">
+          <details><summary><span data-copy="qHours">What are your opening hours?</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p data-copy="aHours">The clinic is open from 8 am to 10 pm. Doctor timings vary, so call or WhatsApp us before you come.</p></details>
           <details><summary><span data-copy="q1">Do I need an appointment?</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p data-copy="a1">Walk-ins are welcome, but booking ahead is the best way to make sure your doctor is available and to wait less.</p></details>
           <details><summary><span data-copy="q2">When are the visiting specialists here?</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p data-copy="a2">Specialists from Patna, Delhi and Varanasi visit on set days. Call or WhatsApp us and we will tell you this week's schedule.</p></details>
           <details><summary><span data-copy="q3">Can I get a lab test without seeing a doctor here?</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p data-copy="a3">Yes. Bring your prescription or tell us the test you need. Call ahead to check availability and the price.</p></details>
@@ -360,6 +365,7 @@
       </nav>
       <div class="footer-contact">
         <span><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span data-copy="location">Sasaram, Bihar, India</span></span>
+        <span><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span data-copy="hours">Open 8 am to 10 pm</span></span>
         <a href="tel:+919999199012" data-phone-link><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span data-phone-text>+91 99991 99012</span></a>
         <a href="https://wa.me/919999199012" data-wa-link target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><span>WhatsApp</span></a>
       </div>

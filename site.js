@@ -18,13 +18,18 @@ const hindi = {
   navVisit: 'समय बुक करें',
   navCabins: 'डॉक्टरों के लिए',
   navFaq: 'सवाल-जवाब',
-  callNow: 'अभी कॉल करें',
   call: 'कॉल करें',
   menu: 'मेनू',
-  heroPill: 'अब सासाराम, बिहार में खुला',
+  heroPill: 'सासाराम में सुबह 8 से रात 10 बजे तक',
+  hours: 'सुबह 8 से रात 10 बजे तक खुला',
+  qHours: 'क्लिनिक कब खुला रहता है?',
+  aHours: 'क्लिनिक सुबह 8 से रात 10 बजे तक खुला रहता है। डॉक्टरों का समय अलग-अलग होता है, इसलिए आने से पहले कॉल या WhatsApp करें।',
   heroLine1: 'डॉक्टर, लैब और दवाइयाँ।',
   heroLine2: 'एक ही मुलाक़ात में।',
-  heroLead: 'पटना, दिल्ली और वाराणसी के विशेषज्ञ डॉक्टर अब सासाराम में मरीज़ देखते हैं। उसी जगह जाँच करवाएँ और छूट पर दवाइयाँ लें। शहर भर में भागदौड़ की ज़रूरत नहीं।',
+  heroLead: 'पटना, दिल्ली और वाराणसी के विशेषज्ञ अब सासाराम में मरीज़ देखते हैं। जाँच और छूट वाली दवाइयाँ उसी जगह।',
+  docAsk: 'क्या आप डॉक्टर हैं?',
+  docLink: 'कक्ष बुक करें',
+  planAsk: 'WhatsApp पर पूछें',
   bookVisit: 'समय बुक करें',
   proofLabel: 'Doc1Point क्यों',
   proof1: 'डॉक्टर, लैब और फ़ार्मेसी',
@@ -166,6 +171,26 @@ const hindi = {
   emergency: 'आपातकाल में 112 पर कॉल करें या नज़दीकी अस्पताल जाएँ।',
 };
 
+// ─── Ready-made WhatsApp questions ───
+const messages = {
+  en: {
+    msgSchedule: 'Hello Doc1Point, which doctors are visiting this week?',
+    msgPlanHour: 'Hello Doc1Point, I am a doctor and would like to book a cabin by the hour.',
+    msgPlanDay: 'Hello Doc1Point, I am a doctor and would like to book a cabin for the full day.',
+  },
+  hi: {
+    msgSchedule: 'नमस्ते Doc1Point, इस हफ़्ते कौन से डॉक्टर आ रहे हैं?',
+    msgPlanHour: 'नमस्ते Doc1Point, मैं डॉक्टर हूँ और घंटे के हिसाब से कक्ष बुक करना है।',
+    msgPlanDay: 'नमस्ते Doc1Point, मैं डॉक्टर हूँ और पूरे दिन के लिए कक्ष बुक करना है।',
+  },
+};
+function setWaMessages(lang) {
+  document.querySelectorAll('[data-wa-msg]').forEach((a) => {
+    a.href = `https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(messages[lang][a.dataset.waMsg])}`;
+  });
+}
+setWaMessages('en');
+
 // ─── Language switch ───
 const languageButton = document.querySelector('#language-button');
 const englishTitle = document.title;
@@ -182,6 +207,7 @@ const translatable = Object.entries(attrMap).flatMap(([marker, attribute]) =>
 function setLanguage(lang) {
   const isHindi = lang === 'hi';
   document.documentElement.lang = lang;
+  setWaMessages(lang);
   document.title = isHindi ? hindi.pageTitle : englishTitle;
   languageButton.lang = isHindi ? 'en' : 'hi';
   languageButton.textContent = isHindi ? 'English' : 'हिन्दी';
